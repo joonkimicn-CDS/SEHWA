@@ -1,0 +1,23 @@
+<svg viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logistics process infographic">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="s" x="-20%" y="-40%" width="140%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#111827" flood-opacity=".10"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="320" fill="#ffffff"/>
+  <text x="40" y="56" font-family="ui-sans-serif, system-ui" font-size="26" font-weight="800" fill="#111827">End-to-End Logistics Flow</text>
+  <text x="40" y="86" font-family="ui-sans-serif, system-ui" font-size="14" fill="#6b7280">Quote → Booking → Transportation → Customs → Delivery</text>
+  <line x1="90" y1="190" x2="1110" y2="190" stroke="#e5e7eb" stroke-width="8" stroke-linecap="round"/>
+  <line x1="90" y1="190" x2="1110" y2="190" stroke="url(#g)" stroke-width="8" stroke-linecap="round" opacity=".25"/>
+  <g filter="url(#s)">
+    <g transform="translate(90,190)"><circle r="26" fill="url(#g)"/><text y="70" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="14" font-weight="800" fill="#111827">Quote</text></g>
+    <g transform="translate(345,190)"><circle r="26" fill="url(#g)"/><text y="70" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="14" font-weight="800" fill="#111827">Booking</text></g>
+    <g transform="translate(600,190)"><circle r="26" fill="url(#g)"/><text y="70" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="14" font-weight="800" fill="#111827">Transport</text></g>
+    <g transform="translate(855,190)"><circle r="26" fill="url(#g)"/><text y="70" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="14" font-weight="800" fill="#111827">Customs</text></g>
+    <g transform="translate(1110,190)"><circle r="26" fill="url(#g)"/><text y="70" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="14" font-weight="800" fill="#111827">Delivery</text></g>
+  </g>
+</svg>
